@@ -47,7 +47,7 @@ This repository records my LeetCode practice solutions, organized by the main al
 | 3370 | [Smallest Number With All Set Bits](https://leetcode.com/problems/smallest-number-with-all-set-bits/) | 🟢 Easy | Math, Bit Manipulation | [C++](bit-manipulation/3370-smallest-number-with-all-set-bits/3370-smallest-number-with-all-set-bits.cpp) |
 | 3688 | [Bitwise OR of Even Numbers in an Array](https://leetcode.com/problems/bitwise-or-of-even-numbers-in-an-array/) | 🟢 Easy | Array, Bit Manipulation | [C++](bit-manipulation/3688-bitwise-or-of-even-numbers-in-an-array/3688-bitwise-or-of-even-numbers-in-an-array.cpp) |
 | 3750 | [Minimum Number of Flips to Reverse Binary String](https://leetcode.com/problems/minimum-number-of-flips-to-reverse-binary-string/) | 🟢 Easy | Bit Manipulation | [解法](bit-manipulation/3750-minimum-number-of-flips-to-reverse-binary-string/solution.md) |
-| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | Two Pointers, String | [C++](strings/3384-first-matching-character-from-both-ends/3384-first-matching-character-from-both-ends.cpp) |
+| 3884 | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | 🟢 Easy | Two Pointers, String | [C++](strings/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.cpp) |
 | 3950 | [Exactly One Consecutive Set Bits Pair](https://leetcode.com/problems/exactly-one-consecutive-set-bits-pair/) | 🟢 Easy | Bit Manipulation | [C++](bit-manipulation/3950-exactly-one-consecutive-set-bits-pair/3950-exactly-one-consecutive-set-bits-pair.cpp) |
 
 ## Languages
